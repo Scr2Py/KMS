@@ -3,31 +3,236 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KMS – Übersicht</title>
+  <title>Ablage- & Organisationsstruktur</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
-    ul { list-style: none; padding: 0; }
-    li { margin: 10px 0; padding: 12px; border: 1px solid #ddd; border-radius: 6px; }
-    a { text-decoration: none; color: #0969da; font-weight: bold; }
-    a:hover { text-decoration: underline; }
-    .sub { display: block; font-size: 0.9em; color: #555; font-weight: normal; }
+    body {
+      background-color: #f8f9fa;
+    }
+    .category-card {
+      border-top-width: 4px;
+      height: 100%;
+    }
+    .cat-planung { border-top-color: #0d6efd; }
+    .cat-werbung { border-top-color: #fd7e14; }
+    .cat-verkauf { border-top-color: #198754; }
+    .cat-unterricht { border-top-color: #6f42c1; }
+    .idea-banner {
+      border-left: 5px solid #ffc107;
+      background-color: #fffdf5;
+    }
   </style>
 </head>
 <body>
-  <h1>Knowledge Management System (KMS)</h1>
-  <p>Planung, Werbung, Verkauf, Untericht, Events, Others</p>
-  <ul>
-    <li><a href="100.html">100 – Planung</a><span class="sub">Konzepte, Strategien, Curricula, Jahresplanung</span></li>
-    <li><a href="200.html">200 – IT &amp; Systeme</a><span class="sub">GAS, Automatisierung, GitHub, Datenbanken</span></li>
-    <li><a href="300.html">300 – Werbematerialien</a><span class="sub">Videos, Images, Homepage</span></li>
-    <li><a href="320.html">320 – Marketing</a><span class="sub">Werbung, Flyer, SNS, Canva, Kampagnen</span></li>
-    <li><a href="330.html">330 – Verkauf</a><span class="sub">Kundenakquise, Beratung, Anmeldungen, Angebote</span></li>
-    <li><a href="350.html">350 – Schülerverwaltung/Organisation</a><span class="sub">Dokumente, Verträge, Abrechnungen, Reports, Stundenpläne</span></li>
-    <li><a href="450.html">450 – Personal</a><span class="sub">Abläufe, Manuals</span></li>
-    <li><a href="500.html">500 – Unterricht</a><span class="sub">Kursstrukturen, Lehrbücher, Unterrichtsmaterialien, Curricula, Syllabus</span></li>
-    <li><a href="600.html">600 – Testzentrum</a><span class="sub">Proken</span></li>
-    <li><a href="700.html">700 – Projekte</a><span class="sub">Test, Schülerarbeiten, Wettbewerbe, Präsentationen</span></li>
-  </ul>
+
+  <div class="container py-5">
+    
+    <!-- Header -->
+    <header class="mb-5 text-center">
+      <h1 class="fw-bold">Knowledge Management System (KMS)</h1>
+      <p class="text-muted">Planung, Werbung, Verkauf, Untericht, Events, Others => Vier klare Hauptkategorien – getrennt nach Arbeitsbereich und Verwendungszweck</p>
+    </header>
+
+    <!-- Status IDEA Hinweis -->
+    <div class="alert idea-banner shadow-sm mb-5" role="alert">
+      <div class="d-flex align-items-center mb-1">
+        <span class="badge bg-warning text-dark me-2">STATUS: IDEA</span>
+        <strong class="fs-5">Vorstufe: Zentrale Ideensammlung</strong>
+      </div>
+      <p class="mb-0 text-secondary">
+        Neue Ideen (z. B. プロ検, Programmierwettbewerbe, neue Kursangebote oder Schülerpräsentationen) wandern <strong>nicht</strong> sofort in die endgültige Ordnerstruktur. Sie erhalten zunächst den Status <code>IDEA</code>. Erst wenn eine Idee konkret ausgearbeitet wird, wird sie einer der vier Hauptkategorien zugeordnet.
+      </p>
+    </div>
+
+    <!-- 4 Hauptkategorien -->
+    <h2 class="h4 fw-bold mb-3">1. Die vier Hauptkategorien</h2>
+    <div class="row g-4 mb-5">
+      
+      <!-- PLANUNG -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card shadow-sm category-card cat-planung">
+          <div class="card-body">
+            <span class="badge bg-primary mb-2">PLANUNG</span>
+            <h3 class="h5 card-title fw-bold">Steuerung &amp; Infrastruktur</h3>
+            <p class="small text-muted">IT &amp; Systeme · Organisation · Ideen · Prozesse</p>
+            <hr>
+            <p class="small fw-semibold mb-1">Schwerpunkt IT &amp; Systeme:</p>
+            <ul class="small ps-3 mb-2">
+              <li>GAS (Google Apps Script)</li>
+              <li>Automatisierung &amp; Prozesse</li>
+              <li>GitHub &amp; Systementwicklung</li>
+              <li>Datenbanken &amp; Dashboards</li>
+              <li>Interne Tools</li>
+            </ul>
+            <p class="small fw-semibold mb-1">Konzepte in Umsetzung:</p>
+            <ul class="small ps-3 mb-0">
+              <li>プロ検 (Programmierprüfung)</li>
+              <li>Programmierwettbewerbe</li>
+              <li>Neue Kursangebote</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- WERBUNG -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card shadow-sm category-card cat-werbung">
+          <div class="card-body">
+            <span class="badge text-bg-warning mb-2" style="background-color: #fd7e14 !important; color: #fff !important;">WERBUNG</span>
+            <h3 class="h5 card-title fw-bold">Außenwirkung &amp; Reichweite</h3>
+            <p class="small text-muted">Homepage · Social Media · Videos · Images · Kampagnen</p>
+            <hr>
+            <p class="small fw-semibold mb-1">Inhalte &amp; Medien:</p>
+            <ul class="small ps-3 mb-0">
+              <li>Homepage / Landingpages</li>
+              <li>Werbevideos &amp; Werbebilder</li>
+              <li>Social-Media-Beiträge</li>
+              <li>Flyer &amp; Kampagnenmaterial</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- VERKAUF -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card shadow-sm category-card cat-verkauf">
+          <div class="card-body">
+            <span class="badge bg-success mb-2">VERKAUF</span>
+            <h3 class="h5 card-title fw-bold">Interessenten &amp; Abschluss</h3>
+            <p class="small text-muted">Anfragen · Beratung · Probeschüler · Abschlüsse</p>
+            <hr>
+            <p class="small fw-semibold mb-1">Arbeitsbereiche:</p>
+            <ul class="small ps-3 mb-0">
+              <li>Anfragenmanagement</li>
+              <li>Beratungsgespräche</li>
+              <li>Probestunden / Probeschüler</li>
+              <li>Anmeldungen &amp; Abschlüsse</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNTERRICHT -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card shadow-sm category-card cat-unterricht">
+          <div class="card-body">
+            <span class="badge mb-2" style="background-color: #6f42c1;">UNTERRICHT</span>
+            <h3 class="h5 card-title fw-bold">Lehre &amp; Lerninhalte</h3>
+            <p class="small text-muted">Materialien · Manuals · Schülerarbeiten · Präsentationen</p>
+            <hr>
+            <p class="small fw-semibold mb-1">Inhalte &amp; Medien:</p>
+            <ul class="small ps-3 mb-0">
+              <li>Unterrichtsmaterialien &amp; Manuals</li>
+              <li>Unterrichtsvideos</li>
+              <li>Schülerarbeiten</li>
+              <li>Schülerpräsentationen</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Zuordnungstabelle Medien & Ideen -->
+    <h2 class="h4 fw-bold mb-3">2. Zuordnung nach Zweck (Medien &amp; ausgearbeitete Ideen)</h2>
+    <div class="card shadow-sm mb-5">
+      <div class="table-responsive">
+        <table class="table table-hover mb-0 align-middle">
+          <thead class="table-light">
+            <tr>
+              <th>Element / Thema</th>
+              <th>Typ</th>
+              <th>Ziel-Kategorie</th>
+              <th>Begründung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Werbevideos &amp; Werbebilder</td>
+              <td>Medien</td>
+              <td><span class="badge" style="background-color: #fd7e14;">WERBUNG</span></td>
+              <td class="text-muted small">Dient der Gewinnung neuer Interessenten</td>
+            </tr>
+            <tr>
+              <td>Homepage / Landingpage</td>
+              <td>Medien</td>
+              <td><span class="badge" style="background-color: #fd7e14;">WERBUNG</span></td>
+              <td class="text-muted small">Öffentliche Präsentation &amp; Sichtbarkeit</td>
+            </tr>
+            <tr>
+              <td>Unterrichtsvideos</td>
+              <td>Medien</td>
+              <td><span class="badge" style="background-color: #6f42c1;">UNTERRICHT</span></td>
+              <td class="text-muted small">Direkter Einsatz beim Lernen im Kurs</td>
+            </tr>
+            <tr>
+              <td>Schülerarbeiten &amp; -präsentationen</td>
+              <td>Medien / Projekt</td>
+              <td><span class="badge" style="background-color: #6f42c1;">UNTERRICHT</span></td>
+              <td class="text-muted small">Ergebnis und Bestandteil des Unterrichts</td>
+            </tr>
+            <tr>
+              <td>プロ検 &amp; Programmierwettbewerbe</td>
+              <td>Konzept (nach IDEA)</td>
+              <td><span class="badge bg-primary">PLANUNG</span></td>
+              <td class="text-muted small">Organisatorische Vorbereitung &amp; Ablaufsteuerung</td>
+            </tr>
+            <tr>
+              <td>Neue Kursangebote</td>
+              <td>Konzept (nach IDEA)</td>
+              <td><span class="badge bg-primary">PLANUNG</span></td>
+              <td class="text-muted small">Struktur- und Angebotsentwicklung vor dem Start</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Entscheidungsschlüssel -->
+    <h2 class="h4 fw-bold mb-3">3. Kleiner Entscheidungsschlüssel: Wohin gehört es?</h2>
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <ol class="list-group list-group-numbered list-group-flush">
+          <li class="list-group-item d-flex justify-content-between align-items-start py-3">
+            <div class="ms-2 me-auto">
+              <div class="fw-bold">Ist es nur eine erste Überlegung oder noch nicht in konkreter Umsetzung?</div>
+              <span class="text-muted small">Noch kein fester Starttermin oder aktive Ausarbeitung vorhanden.</span>
+            </div>
+            <span class="badge bg-warning text-dark rounded-pill fs-6">→ STATUS: IDEA</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start py-3">
+            <div class="ms-2 me-auto">
+              <div class="fw-bold">Verbessert es interne Abläufe, Technik (GAS, Tools, DB) oder organisiert es neue Vorhaben?</div>
+              <span class="text-muted small">Alles rund um Infrastruktur, Prozesse, Organisation und Kursplanung.</span>
+            </div>
+            <span class="badge bg-primary rounded-pill fs-6">→ PLANUNG</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start py-3">
+            <div class="ms-2 me-auto">
+              <div class="fw-bold">Soll es nach außen sichtbar machen und Aufmerksamkeit erzeugen?</div>
+              <span class="text-muted small">Website, Social Media, Kampagnen, Werbevideos und -bilder.</span>
+            </div>
+            <span class="badge rounded-pill fs-6" style="background-color: #fd7e14;">→ WERBUNG</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start py-3">
+            <div class="ms-2 me-auto">
+              <div class="fw-bold">Geht es um konkrete Interessenten, Probestunden oder Vertragsabschlüsse?</div>
+              <span class="text-muted small">Direkter Kontakt vom Erstgespräch bis zur Anmeldung.</span>
+            </div>
+            <span class="badge bg-success rounded-pill fs-6">→ VERKAUF</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start py-3">
+            <div class="ms-2 me-auto">
+              <div class="fw-bold">Wird es direkt im Kurs eingesetzt oder von Schülern erstellt?</div>
+              <span class="text-muted small">Lernmaterialien, Manuals, Lehrvideos, Schülerprojekte und Präsentationen.</span>
+            </div>
+            <span class="badge rounded-pill fs-6" style="background-color: #6f42c1;">→ UNTERRICHT</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+  </div>
+
 </body>
 </html>
