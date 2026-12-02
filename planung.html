@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLANUNG – Ablagestruktur</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f8f9fa; }
+    .sub-card { border-left: 4px solid #0d6efd; height: 100%; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Ablagestruktur</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Übersicht</a></li>
+          <li class="nav-item"><a class="nav-link active" href="planung.html">Planung</a></li>
+          <li class="nav-item"><a class="nav-link" href="werbung.html">Werbung</a></li>
+          <li class="nav-item"><a class="nav-link" href="verkauf.html">Verkauf</a></li>
+          <li class="nav-item"><a class="nav-link" href="unterricht.html">Unterricht</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <div>
+        <span class="badge bg-primary fs-6 mb-2">HAUPTKATEGORIE 1</span>
+        <h1 class="fw-bold mb-1">PLANUNG</h1>
+        <p class="text-muted mb-0">IT &amp; Systeme · Organisation · Ideen · Prozesse</p>
+      </div>
+      <a href="index.html" class="btn btn-outline-secondary btn-sm">← Zurück zur Übersicht</a>
+    </div>
+
+    <div class="alert alert-primary bg-opacity-10 border-primary mb-5">
+      <strong>Leitfrage für diesen Bereich:</strong> Verbessert diese Datei unsere technische Infrastruktur, optimiert sie interne Arbeitsabläufe oder bereitet sie ein neues Projekt organisatorisch vor?
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-md-6">
+        <div class="card shadow-sm sub-card">
+          <div class="card-body">
+            <h2 class="h5 fw-bold">1. IT &amp; Systeme (Arbeitsbereich)</h2>
+            <p class="small text-muted">Keine eigene Hauptkategorie, sondern das technische Fundament der Planung.</p>
+            <ul class="mb-0">
+              <li><strong>GAS (Google Apps Script):</strong> Skripte zur Automatisierung von Tabellen, E-Mails und Formularen</li>
+              <li><strong>Automatisierung &amp; Prozesse:</strong> Workflows zwischen Tools und Diensten</li>
+              <li><strong>GitHub &amp; Systementwicklung:</strong> Quellcode, Versionsverwaltung und Web-Apps</li>
+              <li><strong>Datenbanken &amp; Dashboards:</strong> Datenmodelle, Auswertungen und Kennzahlenübersichten</li>
+              <li><strong>Interne Tools:</strong> Hilfsprogramme für Verwaltung, Planung und Team</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card shadow-sm sub-card">
+          <div class="card-body">
+            <h2 class="h5 fw-bold">2. Organisation &amp; Konzepte</h2>
+            <p class="small text-muted">Vorhaben, die den Status <code>IDEA</code> verlassen haben und nun aufgebaut werden.</p>
+            <ul class="mb-0">
+              <li><strong>Neue Kursangebote:</strong> Rahmenbedingungen, Zielgruppen, Preis- und Zeitmodelle</li>
+              <li><strong>Programmierwettbewerbe:</strong> Anmeldefristen, Regeln, Zeitpläne und Koordination</li>
+              <li><strong>Prüfungsorganisation (z. B. プロ検):</strong> Rahmenbedingungen, Anmeldeabläufe und Terminplanung <em>(Inhalte &amp; Durchführung liegen in UNTERRICHT)</em></li>
+              <li><strong>Interne Prozesse:</strong> Checklisten, Schichtpläne, Jahresplanung und Verwaltung</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="h5 fw-bold mb-3">Empfohlene Ordnerstruktur für PLANUNG</h2>
+    <div class="card shadow-sm">
+      <div class="card-body bg-light font-monospace small">
+        01_PLANUNG/<br>
+        ├── 01_IT_und_Systeme/<br>
+        │   ├── GAS_Skripte/<br>
+        │   ├── Datenbanken_Dashboards/<br>
+        │   └── Interne_Tools/<br>
+        ├── 02_Organisation_und_Prozesse/<br>
+        ├── 03_Konzepte_in_Umsetzung/<br>
+        │   ├── Neue_Kurse/<br>
+        │   └── Wettbewerbe_Events/<br>
+        └── 00_IDEA_Pool/  <em>(Zentrale Ideensammlung vor der Zuordnung)</em>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

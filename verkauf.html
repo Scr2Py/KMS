@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERKAUF – Ablagestruktur</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f8f9fa; }
+    .sub-card { border-left: 4px solid #198754; height: 100%; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Ablagestruktur</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Übersicht</a></li>
+          <li class="nav-item"><a class="nav-link" href="planung.html">Planung</a></li>
+          <li class="nav-item"><a class="nav-link" href="werbung.html">Werbung</a></li>
+          <li class="nav-item"><a class="nav-link active" href="verkauf.html">Verkauf</a></li>
+          <li class="nav-item"><a class="nav-link" href="unterricht.html">Unterricht</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <div>
+        <span class="badge bg-success fs-6 mb-2">HAUPTKATEGORIE 3</span>
+        <h1 class="fw-bold mb-1">VERKAUF</h1>
+        <p class="text-muted mb-0">Anfragen · Beratung · Probeschüler · Abschlüsse</p>
+      </div>
+      <a href="index.html" class="btn btn-outline-secondary btn-sm">← Zurück zur Übersicht</a>
+    </div>
+
+    <div class="alert alert-success bg-opacity-10 border-success mb-5">
+      <strong>Leitfrage für diesen Bereich:</strong> Betrifft dieses Dokument den direkten Weg eines konkreten Interessenten von der ersten Anfrage über die Probestunde bis zur Anmeldung?
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-md-6">
+        <div class="card shadow-sm sub-card">
+          <div class="card-body">
+            <h2 class="h5 fw-bold">1. Erstkontakt &amp; Beratung</h2>
+            <ul class="mb-0">
+              <li><strong>Anfragen:</strong> Eingehende Kontaktformulare, Telefonnotizen und Rückruflisten</li>
+              <li><strong>Beratung:</strong> Gesprächsleitfäden, Kursübersichten für Eltern und Preisinformationen</li>
+              <li><strong>Nachfassen (Follow-up):</strong> Vorlagen und Statusübersichten offener Anfragen</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card shadow-sm sub-card">
+          <div class="card-body">
+            <h2 class="h5 fw-bold">2. Probeschüler &amp; Abschluss</h2>
+            <ul class="mb-0">
+              <li><strong>Probeschüler:</strong> Terminplanung, Feedbackbögen nach Schnupperstunden</li>
+              <li><strong>Abschlüsse:</strong> Anmeldeformulare, Vertragsunterlagen und Onboarding neuer Schüler</li>
+              <li><strong>Auswertung:</strong> Abschlussquoten und Rückmeldungen aus Beratungsgesprächen</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="h5 fw-bold mb-3">Empfohlene Ordnerstruktur für VERKAUF</h2>
+    <div class="card shadow-sm">
+      <div class="card-body bg-light font-monospace small">
+        03_VERKAUF/<br>
+        ├── 01_Anfragen_und_Leads/<br>
+        ├── 02_Beratungsunterlagen/<br>
+        ├── 03_Probeschueler/<br>
+        └── 04_Anmeldungen_und_Abschluesse/
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
